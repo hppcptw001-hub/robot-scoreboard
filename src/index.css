@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+input[type="number"], select, input[type="text"], input[type="date"], input[type="time"] {
+  @apply bg-white border border-[#DDD6FE] rounded-lg p-3 text-base text-[#2E1065] focus:outline-none focus:ring-2 focus:ring-[#8B5CF6] transition-all;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type=number] {
+  -moz-appearance: textfield;
+}
